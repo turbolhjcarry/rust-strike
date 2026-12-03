@@ -1,0 +1,12 @@
+# crates.io 国内镜像（南京大学），用于加速依赖下载。
+#
+# 想要直连官方源时，删除本文件即可；
+# 或者把下面的 replace-with 改成 'crates-io'。
+[source.crates-io]
+replace-with = 'nju-sparse'
+
+[source.nju-sparse]
+registry = "sparse+https://mirror.nju.edu.cn/crates.io-index/"
+
+[net]
+retry = 5
