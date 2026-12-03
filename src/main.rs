@@ -4,6 +4,10 @@
 //! line interface, the engine and the report are added in the following
 //! commits, one concern at a time.
 
+use clap::Parser;
+use strike::cli;
+
 fn main() {
-    println!("strike — scaffolding");
+    let cli = cli::Cli::parse();
+    println!("target: {}", cli.url);
 }
