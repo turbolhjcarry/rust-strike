@@ -9,6 +9,10 @@ readme = "README.md"
 keywords = ["http", "benchmark", "cli", "load-test", "performance"]
 categories = ["command-line-utilities"]
 
+# crate 里有两个二进制：压测工具与自带的压测目标服务。
+# 显式指定默认目标，cargo run 不必再带 --bin。
+default-run = "strike"
+
 [dependencies]
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }
