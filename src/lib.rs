@@ -8,8 +8,9 @@
 //!
 //! - [`cli`] — argument definitions and validated configuration
 //! - [`stats`] — latency histograms, percentiles and distribution buckets
+//! - [`report`] — human readable and JSON reports plus the live progress line
 //! - `bench` — the concurrent benchmarking engine
-//! - `report` — human readable and JSON reports plus the live progress line
 
 pub mod cli;
+pub mod report;
 pub mod stats;
